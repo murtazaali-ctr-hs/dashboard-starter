@@ -4,7 +4,7 @@ This is the starter template for the Handshake Learn mission **Build a Live Dash
 
 To start, click **Use this template** › **Create a new repository**, and follow the mission's Build page.
 
-**Live demo of the starter:** REPLACE_WITH_PAGES_URL
+[**Live demo of the starter**](https://murtazaali-ctr-hs.github.io/dashboard-starter/)
 
 ## What's in here
 
